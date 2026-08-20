@@ -28,7 +28,7 @@ class SourceCitation(BaseModel):
 
 class ChatRequest(BaseModel):
     question: str
-    top_k: Optional[int] = 4
+    top_k: Optional[int] = 6
 
 class ChatResponse(BaseModel):
     answer: str

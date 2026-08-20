@@ -24,5 +24,5 @@ def health_check():
     return {
         "status": "healthy",
         "service": "AI Study Assistant Backend",
-        "azure_endpoint_configured": bool(settings.AZURE_OPENAI_ENDPOINT)
+        "openai_api_key_configured": bool(settings.OPENAI_API_KEY)
     }
